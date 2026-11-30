@@ -1,12 +1,6 @@
 PREFIX :        <https://zlatareva.github.io/ccsuLinkedData/catalog.ttl#> 
 PREFIX dcterms: <http://purl.org/dc/terms/>
 PREFIX schema:  <https://schema.org/>
-PREFIX wd: <http://www.wikidata.org/entity/> 
-
-:CCSU a schema:CollegeOrUniversity ;
-    schema:name "Central Connecticut State University"@en ;
-    schema:location wd:Q49172 ;
-    schema:sameAs wd:Q1053764 .
 
 :CompScBA  dcterms:source    <https://ccsu.smartcatalogiq.com/en/2025-2026/undergraduate-graduate-catalog/undergraduate-majors/computer-science-ba/>;
         :requiresCoreCourse  :CS253 , :CS152 , :CS151 .
